@@ -13,5 +13,6 @@ const organizationsController = new OrganizationsController(organizationsService
 organizationsRoutes.use(authenticate);
 organizationsRoutes.post('/', (req, res) => organizationsController.create(req, res));
 organizationsRoutes.delete('/:id', authorize('delete:organization'), (req, res) => organizationsController.delete(req, res));
+organizationsRoutes.get('/', (req, res) => organizationsController.findAll(req, res));
 
 export { organizationsRoutes };

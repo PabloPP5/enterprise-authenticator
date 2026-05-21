@@ -25,4 +25,8 @@ export class OrganizationsService {
         }
         await this.organizationsRepository.delete(id);
     }
+
+    async findAll() {
+        return this.organizationsRepository.findAll();
+    }
 }

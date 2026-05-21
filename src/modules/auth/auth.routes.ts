@@ -18,5 +18,4 @@ authRoutes.post('/login', (req, res) => authController.login(req, res));
 authRoutes.post('/refresh', (req, res) => authController.refresh(req, res));
 authRoutes.post('/logout', (req, res) => authController.logout(req, res));
 authRoutes.post('/login', loginRateLimiter, (req, res) => authController.login(req, res));
-
 export { authRoutes };

@@ -29,4 +29,13 @@ export class OrganizationsController {
             return res.status(400).json({ error: error.message || 'Internal server error' });
         }
     }
+
+    async findAll(req: Request, res: Response) {
+        try {
+            const organizations = await this.organizationsService.findAll();
+            return res.status(200).json(organizations);
+        } catch (error: any) {
+            return res.status(400).json({ error: error.message || 'Internal server error' });
+        }
+    }
 }

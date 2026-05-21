@@ -17,4 +17,8 @@ export class OrganizationsRepository {
     async delete(id: string): Promise<void> {
         await prisma.organization.delete({ where: { id } });
     }
+    
+    async findAll(): Promise<Organization[]> {
+        return prisma.organization.findMany();
+    }
 }
