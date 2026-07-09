@@ -1,10 +1,10 @@
-# 🛡️ Enterprise Authenticator
+# Enterprise Authenticator
 
 > Provedor de Autenticação e Autorização Corporativo (Identity Provider) de alta performance, construído sobre uma arquitetura modular orientada a domínios.
 
 ---
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 O **Enterprise Authenticator** é um sistema de autenticação e autorização projetado para atender aos padrões exigidos por aplicações de grande porte. O sistema funciona como um Identity Provider (IdP) centralizado, onde outras aplicações delegam o controle de identidade e acesso.
 
@@ -12,7 +12,7 @@ Diferente de um simples sistema de login, este projeto implementa conceitos reai
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 | Camada | Tecnologia |
 |---|---|
@@ -28,7 +28,7 @@ Diferente de um simples sistema de login, este projeto implementa conceitos reai
 
 ---
 
-## ⚙️ Diferenciais Técnicos
+## Diferenciais Técnicos
 
 ### Arquitetura Multi-Tenant
 Isolamento completo de dados por organização. Usuários, roles e permissões são escopados por `organization`, permitindo que múltiplas empresas compartilhem a mesma infraestrutura sem vazamento de dados entre tenants.
@@ -57,7 +57,7 @@ Cada módulo de domínio (`auth`, `users`, `tokens`, `roles`, `organizations`) �
 
 ---
 
-## 🚀 Como Rodar
+## Como Rodar
 
 ### Pré-requisitos
 - Node.js 20+
@@ -115,7 +115,7 @@ API disponível em `http://localhost:3333`
 
 ---
 
-## 📡 Endpoints
+## Endpoints
 
 ### Autenticação
 
@@ -147,7 +147,7 @@ API disponível em `http://localhost:3333`
 
 ---
 
-## 🔐 Fluxo de Autenticação
+## Fluxo de Autenticação
 
 ```
 1. POST /auth/login
@@ -167,7 +167,7 @@ API disponível em `http://localhost:3333`
 
 ---
 
-## 🗂️ Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 src/
@@ -189,7 +189,7 @@ src/
 
 ---
 
-## 🗄️ Modelo de Dados
+## Modelo de Dados
 
 ```
 users ──────────── user_roles ──── roles ──── role_permissions ──── permissions
